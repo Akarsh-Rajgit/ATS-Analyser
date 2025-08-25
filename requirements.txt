@@ -1,0 +1,14 @@
+streamlit
+google-generativeai
+python-dotenv
+pdf2image
+
+
+# conda info --envs
+# conda activate D:\ATS\venv
+
+
+# to run the program  : streamlit run app.py
+
+
+
